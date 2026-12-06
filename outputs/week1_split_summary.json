@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "total_pairs": 1168,
+  "train_count": 817,
+  "val_count": 175,
+  "test_count": 176,
+  "train_ratio_pct": 69.95,
+  "val_ratio_pct": 14.98,
+  "test_ratio_pct": 15.07
+}

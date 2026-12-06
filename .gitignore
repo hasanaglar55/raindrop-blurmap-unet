@@ -1,0 +1,6 @@
+dataset_raw/
+blur_maps_cache/
+checkpoints/
+splits/
+__pycache__/
+*.pyc

@@ -1,0 +1,19 @@
+{
+  "tensor_shape": [
+    4,
+    256,
+    256
+  ],
+  "dtype": "float32",
+  "value_range": [
+    0.0,
+    1.0
+  ],
+  "split_counts": {
+    "train": 817,
+    "val": 175,
+    "test": 176
+  },
+  "total_verified": 1168,
+  "error_count": 0
+}
