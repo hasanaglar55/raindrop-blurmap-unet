@@ -1,0 +1,20 @@
+{
+  "exp_key": "exp2",
+  "exp_name": "exp2_4ch_l1mse",
+  "label": "3. Hafta - 4K RGB+BlurMap (L1/MSE)",
+  "in_channels": 4,
+  "loss_type": "l1_mse",
+  "parameters": 1798339,
+  "precision": "FP32",
+  "seed": 42,
+  "img_size": 256,
+  "batch_size": 8,
+  "lr_init": 0.001,
+  "epochs_run": 50,
+  "best_epoch": 43,
+  "best_val_psnr_db": 25.232,
+  "best_val_ssim": 0.8398,
+  "train_duration_sec": 1348.9,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce GTX 1650 Ti"
+}

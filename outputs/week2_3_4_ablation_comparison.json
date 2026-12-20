@@ -1,0 +1,77 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce GTX 1650 Ti",
+  "raw_input": {
+    "test_samples": 176,
+    "raw_input_psnr_db": 21.545,
+    "raw_input_ssim": 0.7776,
+    "raw_input_mse": 0.010231,
+    "raw_input_lab_delta_e": 7.72
+  },
+  "experiments": {
+    "exp1": {
+      "exp_key": "exp1",
+      "exp_name": "exp1_rgb_baseline",
+      "label": "2. Hafta - Baseline (3K RGB + L1/MSE)",
+      "in_channels": 3,
+      "loss_type": "l1_mse",
+      "parameters": 1798051,
+      "model_size_mb": 6.9,
+      "test_psnr_db": 25.377,
+      "test_ssim": 0.848,
+      "test_mse": 0.003962,
+      "test_lab_delta_e": 5.79,
+      "avg_inference_ms": 12.73,
+      "best_epoch": 49,
+      "epochs_run": 50,
+      "train_duration_sec": 1313.1,
+      "delta_psnr_vs_exp1": 0.0,
+      "delta_ssim_vs_exp1": 0.0
+    },
+    "exp2": {
+      "exp_key": "exp2",
+      "exp_name": "exp2_4ch_l1mse",
+      "label": "3. Hafta - 4K RGB+BlurMap (L1/MSE)",
+      "in_channels": 4,
+      "loss_type": "l1_mse",
+      "parameters": 1798339,
+      "model_size_mb": 6.9,
+      "test_psnr_db": 25.104,
+      "test_ssim": 0.8422,
+      "test_mse": 0.004224,
+      "test_lab_delta_e": 5.93,
+      "avg_inference_ms": 20.59,
+      "best_epoch": 43,
+      "epochs_run": 50,
+      "train_duration_sec": 1348.9,
+      "delta_psnr_vs_exp1": -0.273,
+      "delta_ssim_vs_exp1": -0.0058
+    },
+    "exp3": {
+      "exp_key": "exp3",
+      "exp_name": "exp3_4ch_edge",
+      "label": "4. Hafta - 4K RGB+BlurMap (Kenar Koruyucu)",
+      "in_channels": 4,
+      "loss_type": "edge_preserving",
+      "parameters": 1798339,
+      "model_size_mb": 6.9,
+      "test_psnr_db": 25.425,
+      "test_ssim": 0.8561,
+      "test_mse": 0.003959,
+      "test_lab_delta_e": 5.75,
+      "avg_inference_ms": 20.46,
+      "best_epoch": 45,
+      "epochs_run": 50,
+      "train_duration_sec": 1446.0,
+      "delta_psnr_vs_exp1": 0.048,
+      "delta_ssim_vs_exp1": 0.0081
+    }
+  },
+  "target_checks": {
+    "H2_baseline_psnr_ge_25": true,
+    "H2_baseline_ssim_ge_080": true,
+    "H3_exp3_delta_psnr_ge_1": false,
+    "H3_exp3_delta_ssim_ge_002": false,
+    "H4_preview_infer_lt_50ms": true
+  }
+}

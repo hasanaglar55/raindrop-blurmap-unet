@@ -1,0 +1,20 @@
+{
+  "exp_key": "exp1",
+  "exp_name": "exp1_rgb_baseline",
+  "label": "2. Hafta - Baseline (3K RGB + L1/MSE)",
+  "in_channels": 3,
+  "loss_type": "l1_mse",
+  "parameters": 1798051,
+  "precision": "FP32",
+  "seed": 42,
+  "img_size": 256,
+  "batch_size": 8,
+  "lr_init": 0.001,
+  "epochs_run": 50,
+  "best_epoch": 49,
+  "best_val_psnr_db": 25.442,
+  "best_val_ssim": 0.8455,
+  "train_duration_sec": 1313.1,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce GTX 1650 Ti"
+}
